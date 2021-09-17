@@ -3,7 +3,7 @@
 - <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/로그인">로그인</a>
 
 ### 게시판
-- 게시글 작성
+- <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/게시글-작성">게시글 작성</a>
 - 전체 게시글 조회
 - 해당 게시글 클릭시 조회
 
