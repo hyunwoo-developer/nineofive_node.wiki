@@ -17,9 +17,11 @@ X
             "content": "할일 1",
             "checked": 0
         },
+        {
             "content": "할일 2",
             "checked": 1
         },
+        {
             "content": "할일 3",
             "checked": 1
         },
