@@ -8,8 +8,7 @@ POST todos
 
 ```json
 {
-    "content": "투두 테스트",
-    "checked": 0
+    "content": "투두 테스트"
 }
 ```
 
