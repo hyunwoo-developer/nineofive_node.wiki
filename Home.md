@@ -12,6 +12,6 @@
 - <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/전체-이미지-조회">전체 이미지 조회</a>
 
 ### Todo
-- todo 작성
+- <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/todo-작성">todo 작성</a>
 - 전체 todo 조회
 - todo 체크 추가 또는 제거
