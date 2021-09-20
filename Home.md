@@ -4,7 +4,7 @@
 
 ### 게시판
 - <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/게시글-작성">게시글 작성</a>
-- 전체 게시글 조회
+- <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/전체-게시글-조회">전체 게시글 조회</a>
 - 해당 게시글 클릭시 조회
 
 ### 갤러리
