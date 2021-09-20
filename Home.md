@@ -15,3 +15,4 @@
 - <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/todo-작성">todo 작성</a>
 - <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki">전체 todo 조회</a>
 - <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/todo-체크-수정">todo 체크 수정</a>
+- todo 삭제
