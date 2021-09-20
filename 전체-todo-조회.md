@@ -12,18 +12,21 @@ X
 ```json
 {
     "message": "전체 todo 조회 성공",
-    "data": [
+   "data": [
         {
+            "todosIdx": 1,
             "content": "할일 1",
             "checked": 0
         },
         {
+            "todosIdx": 2,
             "content": "할일 2",
-            "checked": 1
+            "checked": 0
         },
         {
-            "content": "할일 3",
-            "checked": 1
+            "todosIdx": 3,
+            "content": "할일 8",
+            "checked": 0
         },
         ...
     ]
