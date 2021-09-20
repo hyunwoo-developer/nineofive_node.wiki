@@ -8,7 +8,7 @@
 - <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/해당-게시글-클릭시-조회">해당 게시글 클릭시 조회</a>
 
 ### 갤러리
-- 이미지 업로드
+- <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/이미지-업로드">이미지 업로드</a>
 - 전체 이미지 조회
 
 ### Todo
