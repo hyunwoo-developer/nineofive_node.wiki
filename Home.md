@@ -9,7 +9,7 @@
 
 ### 갤러리
 - <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/이미지-업로드">이미지 업로드</a>
-- 전체 이미지 조회
+- <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/전체-이미지-조회">전체 이미지 조회</a>
 
 ### Todo
 - todo 작성
