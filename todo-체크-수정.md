@@ -1,7 +1,7 @@
 ## todo 체크 수정
 > Context-type: application/json
 ```http
-PUT todos/:todoIdx
+PUT todos/:todosIdx
 ```
 
 #### Request
