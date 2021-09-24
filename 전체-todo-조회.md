@@ -1,4 +1,4 @@
-## 게시글 작성
+## 전체 todo 조회
 > Context-type: application/json
 ```http
 GET todos
