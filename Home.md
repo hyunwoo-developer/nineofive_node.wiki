@@ -6,6 +6,7 @@
 - <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/게시글-작성">게시글 작성</a>
 - <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/전체-게시글-조회">전체 게시글 조회</a>
 - <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/해당-게시글-클릭시-조회">해당 게시글 조회</a>
+- 해당 게시글 수정
 - <a href="https://github.com/hyunwoo-developer/nineofive_node/wiki/해당-게시글-삭제">해당 게시글 삭제</a>
 
 ### 갤러리
